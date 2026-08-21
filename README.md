@@ -1,7 +1,7 @@
 # Uydu Geliştirme El Kitabı (Satellite Development Handbook)
 
 Bu repository, uydu takımımızın geçmişten bugüne ve gelecekteki tüm projelerinde kullanabileceği **Kapsamlı Uydu Geliştirme El Kitabı**dır. 
-Amacımız, takım üyelerine sistem mühendisliği yaklaşımından, detaylı alt sistem tasarımlarına, yazılım mimarilerinden, test ve operasyon prosedürlerine kadar her konuda **mühendislik seviyesinde** bir rehber sunmaktır.
+Amacımız, takım üyelerine sistem mühendisliği yaklaşımından, detaylı alt sistem tasarımlarına, yazılım mimarilerinden, test ve operasyon prosedürlerine kadar her konuda özet bir rehber sunmaktır.
 
 ## 1. Bu El Kitabının Amacı
 
